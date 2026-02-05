@@ -38,6 +38,14 @@ Cloudflare Worker service for bot monitoring:
 - Health endpoints
 - Built with **Cloudflare Workers** and **Durable Objects**
 
+- ### 🏁 [F1-ELO-Rankings](https://github.com/Penguin0011/F1-ELO-Rankings)
+Interactive Formula 1 driver rankings powered by ELO ratings:
+- 📊 75 years of F1 history with dynamic leaderboards
+- 🏎️ Driver comparisons and head-to-head analysis
+- 📈 Timeline visualizations of rating changes
+- ⚡ Real-time statistics and performance metrics
+- Built with **JavaScript** and data visualization libraries
+
 ## 🌐 Connect With Me
 [![Website](https://img.shields.io/badge/Website-spaceyboi.com-blue?style=for-the-badge)](https://spaceyboi.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-clouddev.cc-orange?style=for-the-badge)](https://clouddev.cc)
