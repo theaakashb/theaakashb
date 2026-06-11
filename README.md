@@ -1,4 +1,4 @@
-# Hi there, I'm Penguin 👋
+# Hi there, I'm Aakash 👋
 
 ## 🚀 About Me
 I'm a developer passionate about creating Discord bots and web applications. I focus on building reliable, feature-rich services and monitoring solutions.
