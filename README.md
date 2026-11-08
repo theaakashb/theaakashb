@@ -22,13 +22,13 @@ Developer working across web apps, Cloudflare edge services, and homelab infrast
 
 ## 📦 Featured Projects
 
-### 📦 [shelfmate](https://github.com/Penguin0011/shelfmate)
+### 📦 [shelfmate](https://github.com/theaakashb/shelfmate)
 Household inventory in numbered NFC-tagged boxes:
 - 📷 AI photo recognition to catalog box contents
 - 🔍 Search across everything you own
 - Built with **Python**
 
-### 🏁 [FastAPI-ELO-Calculator](https://github.com/Penguin0011/FastAPI-ELO-Calculator)
+### 🏁 [FastAPI-ELO-Calculator](https://github.com/theaakashb/FastAPI-ELO-Calculator)
 ELO rating engine for Formula 1 drivers:
 - Pulls race data from **fastf1**
 - Weights results by teammate, field strength, and finishing position
@@ -42,7 +42,7 @@ ELO rating engine for Formula 1 drivers:
 More detail on all of it at [clouddev.cc](https://clouddev.cc).
 
 ## 📊 GitHub Stats
-![Penguin's GitHub stats](https://github-readme-stats.vercel.app/api?username=Penguin0011&show_icons=true&theme=dark)
+![Penguin's GitHub stats](https://github-readme-stats.vercel.app/api?username=theaakashb&show_icons=true&theme=dark)
 
 ---
 💼 Currently working on Shelfmate, F1 ELO rankings, and homelab automation — portfolio at [clouddev.cc](https://clouddev.cc)
