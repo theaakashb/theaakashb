@@ -42,7 +42,7 @@ ELO rating engine for Formula 1 drivers:
 More detail on all of it at [clouddev.cc](https://clouddev.cc).
 
 ## 📊 GitHub Stats
-![Aakash's GitHub stats](https://github-readme-stats.vercel.app/api?username=theaakashb&show_icons=true&theme=dark)
+![Aakash's GitHub stats](https://ghstats.dev/api/card?username=theaakashb)
 
 ---
 💼 Currently working on Shelfmate, F1 ELO rankings, and homelab automation — portfolio at [clouddev.cc](https://clouddev.cc)
